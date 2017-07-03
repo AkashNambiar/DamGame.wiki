@@ -24,10 +24,10 @@ Welcome to the DamGame wiki!
 The objective of the game is to make sure that the dam doesn't collapse. To ensure this, you must fix each crack that appears on the dam. 
 
 #### Gameplay Mechanics
-
+As you fix more cracks your score will increase, also the longer the dam will stay standing. But at the end of each game, will gain rewards. With those rewards you will have the ability to upgrade tools and unlock new tools. And with new and improved tools you can help make the dam last longer. Lasting longer will increase you rewards.
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+A typical game will have a dam that takes up a majority of the screen, tools that appear at the bottom of the screen, and the rest will be aesthetics. Also if you leave a crack unfixed, there will be an animation showing water pouring out. 
 
 [Back to top ^](#)
 
