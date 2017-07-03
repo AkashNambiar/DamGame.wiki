@@ -21,10 +21,10 @@ Welcome to the DamGame wiki!
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+The objective of the game is to make sure that the dam doesn't collapse. To ensure this, you must fix each crack that appears on the dam. 
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+
 
 #### Level Design
 [describe what a typical level or puzzle would look like]
