@@ -43,9 +43,9 @@ There will be only 2 controls, swiping to throw away and tapping to fix. If ther
 
 #### Classes/SKS
 * Classes
-  The required classes that must be implemented are the gameScene and a class that will create random cracks.
+  * The required classes that must be implemented are the gameScene and a class that will create random cracks.
 * SKS
-  For this game, there will need to be a gameScene, mainMenu Scene, and a an animationScene. 
+  * For this game, there will need to be a gameScene, mainMenu Scene, and a an animationScene. 
 
 [Back to top ^](#)
 
