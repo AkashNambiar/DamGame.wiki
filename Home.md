@@ -21,7 +21,7 @@ Welcome to the DamGame wiki!
 ### Game Design
 
 #### Objective
-The objective of the game is to make sure that the dam doesn't collapse. To ensure this, you must fix each crack that appears on the dam. 
+The objective of the game is to make sure that the dam doesn't collapse. To ensure this, you must fix each crack that appears on the dam. If a crack is left unfixed for certain amount of time, water will start to pour out. 
 
 #### Gameplay Mechanics
 As you fix more cracks your score will increase, also the longer the dam will stay standing. But at the end of each game, will gain rewards. With those rewards you will have the ability to upgrade tools and unlock new tools. And with new and improved tools you can help make the dam last longer. Lasting longer will increase you rewards.
