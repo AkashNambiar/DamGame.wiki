@@ -36,16 +36,16 @@ The objective of the game is to make sure that the dam doesn't collapse. To ensu
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+There will be two screen in this game, a mainMenu and a gameScene. The mainMenu will only have instructions and and a button, which will lead you to the gameScene. On the gameScene is the game itself, with all the core mechanics.
 
 #### Controls/Input
-[describe the control scheme used in the game]
+There will be only 2 controls, swiping to throw away and tapping to fix. If there is a tool that is not needed, you swipe down to throw that tool away. However if there is tool that is necessary, you must tap the crack you want to fix.
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  The required classes that must be implemented are the gameScene and a class that will create random cracks.
 * SKS
-  * [list SKS files you will need to create]
+  For this game, there will need to be a gameScene, mainMenu Scene, and a an animationScene. 
 
 [Back to top ^](#)
 
