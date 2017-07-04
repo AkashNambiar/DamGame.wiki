@@ -52,28 +52,28 @@ There will be only 2 controls, swiping to throw away and tapping to fix. If ther
 ---
 
 ### MVP Milestones
-[The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+The MVP will just be a dam fixing game without a special animations and very basic assets. Also there will only be basic tools without the ability to upgrade them. 
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+* Figure out the overall layout of the scene, and making the controls very user friendly. Also start the basic code for the game.
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* Make cracks appear on the dam, with simple animation. And make touch control to fix the cracks.
 
 #### Week 3
-* [goals for the week]
+* Start to incorporate the different types of tools, with a tool scroller. Also making a control to throw tools away. 
 
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
+* Make an algorithm to calculate the players score and how much rewards the player will receive.
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Work on putting in basic animations and more detailed assets. 
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Start to work on publishing the app. 
 
 [Back to top ^](#)
